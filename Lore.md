@@ -6,6 +6,8 @@ The cars are fully aware that there are other life forms on nearby planets and u
 
 ## Characters
 _Charlie_ is the main character, a responsible young car who finds excitement in doing Sudoku on Friday nights and reading the paper before work. His favorite form of exercise is mowing the lawn, and he enjoys listening to podcasts about stocks and business to improve his returns on stocks. Often, when Charlie is feeling dangerous, he'll buy a 1000 piece puzzle _just_ for himself.
+
 _Other Earth players_ were kidnapped alongside Charlie to represent Earth in this soccer game.
+
 _Other opponent players_
 
